@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestão de Tarefas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📋 Gestão de Tarefas</h1>
+
+    <p id="error-message" class="error hidden"></p>
+    <p id="success-message" class="success-message hidden"></p>
+
+
+<div class="filters">
+  <button onclick="setFiltro('todas')">Todas</button>
+  <button onclick="setFiltro('pendente')">Pendentes</button>
+  <button onclick="setFiltro('concluida')">Concluídas</button>
+  <button type="button" onclick="criarTarefa()">Adicionar</button>
+</div>
+
+    <form id="task-form">
+      <input type="text" id="titulo" placeholder="Título da tarefa" required />
+      <input type="text" id="descricao" placeholder="Descrição" required />
+     <button type="submit" id="btn-submit" class="btn btn-add" disabled>Adicionar</button>
+    </form>
+
+    <div id="error"></div>
+
+
+  <div id="empty-state" class="empty-state"> <p>🎉 Nenhuma tarefa! Adicione sua primeira tarefa acima.</p>
+</div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
